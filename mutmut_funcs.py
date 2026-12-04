@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة mutmut لـ APL.
 
-اختبار الطفرات.
+مكتبة mutmut للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية mutmut، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -185,16 +185,15 @@ MUTMUT_FUNCS = {
     "ميوتميوت_وتيلس_تسجيل_وتيلس_جلب_سجل_ملف_مسار": "mutmut.utils.logging_utils.get_log_file_path",
     "ميوتميوت_وتيلس_تسجيل_وتيلس_جلب_لوجير": "mutmut.utils.logging_utils.get_logger",
     "ميوتميوت_وتيلس_تسجيل_وتيلس_سيتوب_ملف_تسجيل": "mutmut.utils.logging_utils.setup_file_logging",
-    "ميوتميوت_وتيلس_ساف_سيتبروكتيتل_ساف_سيتبروكتيتل": "mutmut.utils.safe_setproctitle.safe_setproctitle",
     "ميوتميوت_وتيلس_فورمات_وتيلس_بارس_موتانت_مفتاح": "mutmut.utils.format_utils.parse_mutant_key",
     "ميوتميوت_وتيلس_فورمات_وتيلس_جلب_موتانت_اسم": "mutmut.utils.format_utils.get_mutant_name",
     "ميوتميوت_وتيلس_فورمات_وتيلس_جلب_مودول_فروم_مفتاح": "mutmut.utils.format_utils.get_module_from_key",
     "ميوتميوت_وتيلس_فورمات_وتيلس_ستريب_بريفيكس": "mutmut.utils.format_utils.strip_prefix",
     "ميوتميوت_وتيلس_فورمات_وتيلس_ماك_موتانت_مفتاح": "mutmut.utils.format_utils.make_mutant_key",
     "ميوتميوت_وتيلس_فورمات_وتيلس_مانجليد_اسم_فروم_موتانت_اسم": "mutmut.utils.format_utils.mangled_name_from_mutant_name",
+    "ميوتميوت_وتيلس_فورمات_وتيلس_هل_موتاتيد_ميثود_اسم": "mutmut.utils.format_utils.is_mutated_method_name",
+    "ميوتميوت_وتيلس_فورمات_وتيلس_هل_موتموت_جينيراتيد_اسم": "mutmut.utils.format_utils.is_mutmut_generated_name",
     "ميوتميوت_وتيلس_فورمات_وتيلس_وريج_فونكتيون_اند_كلاس_ناميس_فروم_مفتاح": "mutmut.utils.format_utils.orig_function_and_class_names_from_key",
-    "ميوتميوت_وتيلس_فورمات_وتيلس_يس_موتاتيد_ميثود_اسم": "mutmut.utils.format_utils.is_mutated_method_name",
-    "ميوتميوت_وتيلس_فورمات_وتيلس_يس_موتموت_جينيراتيد_اسم": "mutmut.utils.format_utils.is_mutmut_generated_name",
     "ميوتميوت_وتيلس_ملف_وتيلس_انسخ_السو_انسخ_فيليس": "mutmut.utils.file_utils.copy_also_copy_files",
     "ميوتميوت_وتيلس_ملف_وتيلس_انسخ_سرك_دير": "mutmut.utils.file_utils.copy_src_dir",
     "ميوتميوت_وتيلس_ملف_وتيلس_تشانج_كود": "mutmut.utils.file_utils.change_cwd",
@@ -205,66 +204,6 @@ MUTMUT_FUNCS = {
     "ميوتميوت_وتيلس_ملف_وتيلس_والك_موتاتابل_فيليس": "mutmut.utils.file_utils.walk_mutatable_files",
     "ميوتميوت_وركيرس_سباون_وركير_مين": "mutmut.workers.spawn_worker.main",
     "ميوتميوت_وركيرس_مهلة_ريجيستير_مهلة": "mutmut.workers.timeout.register_timeout",
-    "ميوتميوت_وركيرس_يسولاتيون_جلب_موتانت_رونير": "mutmut.workers.isolation.get_mutant_runner",
-    "ميوتميوت_وركيرس_يسولاتيون_رونينج_وركير": "mutmut.workers.isolation.RunningWorker",
-    "ميوتميوت_وركيرس_يسولاتيون_ريكف_ميساج": "mutmut.workers.isolation.recv_message",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير": "mutmut.workers.isolation.SpawnRunner",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_إيقاف_كل_وركيرس": "mutmut.workers.isolation.SpawnRunner.stop_all_workers",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_انتظار_فور_نتيجة": "mutmut.workers.isolation.SpawnRunner.wait_for_result",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_بيندينج_عدد": "mutmut.workers.isolation.SpawnRunner.pending_count",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_ستارتوب": "mutmut.workers.isolation.SpawnRunner.startup",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_سوبميت": "mutmut.workers.isolation.SpawnRunner.submit",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_سيجنال_ورك_كومبليت": "mutmut.workers.isolation.SpawnRunner.signal_work_complete",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شغّل_فورسيد_فيل": "mutmut.workers.isolation.SpawnRunner.run_forced_fail",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شغّل_كلين_تيستس": "mutmut.workers.isolation.SpawnRunner.run_clean_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شوتدون": "mutmut.workers.isolation.SpawnRunner.shutdown",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_قائمة_كل_تيستس": "mutmut.workers.isolation.SpawnRunner.list_all_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_كوليكت_إحصاءات": "mutmut.workers.isolation.SpawnRunner.collect_stats",
-    "ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_يملك_كاباسيتي": "mutmut.workers.isolation.SpawnRunner.has_capacity",
-    "ميوتميوت_وركيرس_يسولاتيون_سيند_ميساج": "mutmut.workers.isolation.send_message",
-    "ميوتميوت_وركيرس_يسولاتيون_شغّل_ين_فورك": "mutmut.workers.isolation.run_in_fork",
-    "ميوتميوت_وركيرس_يسولاتيون_شغّل_ين_فورك_ويث_نتيجة": "mutmut.workers.isolation.run_in_fork_with_result",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير": "mutmut.workers.isolation.ForkRunner",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_إيقاف_كل_وركيرس": "mutmut.workers.isolation.ForkRunner.stop_all_workers",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_انتظار_فور_نتيجة": "mutmut.workers.isolation.ForkRunner.wait_for_result",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_بيندينج_عدد": "mutmut.workers.isolation.ForkRunner.pending_count",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_ستارتوب": "mutmut.workers.isolation.ForkRunner.startup",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_سوبميت": "mutmut.workers.isolation.ForkRunner.submit",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_سيجنال_ورك_كومبليت": "mutmut.workers.isolation.ForkRunner.signal_work_complete",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شغّل_فورسيد_فيل": "mutmut.workers.isolation.ForkRunner.run_forced_fail",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شغّل_كلين_تيستس": "mutmut.workers.isolation.ForkRunner.run_clean_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شوتدون": "mutmut.workers.isolation.ForkRunner.shutdown",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_قائمة_كل_تيستس": "mutmut.workers.isolation.ForkRunner.list_all_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_كوليكت_إحصاءات": "mutmut.workers.isolation.ForkRunner.collect_stats",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_يملك_كاباسيتي": "mutmut.workers.isolation.ForkRunner.has_capacity",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير": "mutmut.workers.isolation.ForkServerRunner",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_إيقاف_كل_وركيرس": "mutmut.workers.isolation.ForkServerRunner.stop_all_workers",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_انتظار_فور_نتيجة": "mutmut.workers.isolation.ForkServerRunner.wait_for_result",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_بيندينج_عدد": "mutmut.workers.isolation.ForkServerRunner.pending_count",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_ستارتوب": "mutmut.workers.isolation.ForkServerRunner.startup",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_سوبميت": "mutmut.workers.isolation.ForkServerRunner.submit",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_سيجنال_ورك_كومبليت": "mutmut.workers.isolation.ForkServerRunner.signal_work_complete",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شغّل_فورسيد_فيل": "mutmut.workers.isolation.ForkServerRunner.run_forced_fail",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شغّل_كلين_تيستس": "mutmut.workers.isolation.ForkServerRunner.run_clean_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شوتدون": "mutmut.workers.isolation.ForkServerRunner.shutdown",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_قائمة_كل_تيستس": "mutmut.workers.isolation.ForkServerRunner.list_all_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_كوليكت_إحصاءات": "mutmut.workers.isolation.ForkServerRunner.collect_stats",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_يملك_كاباسيتي": "mutmut.workers.isolation.ForkServerRunner.has_capacity",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_كراش_خطأ": "mutmut.workers.isolation.ForkServerCrashError",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير": "mutmut.workers.isolation.MutantRunner",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_إيقاف_كل_وركيرس": "mutmut.workers.isolation.MutantRunner.stop_all_workers",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_انتظار_فور_نتيجة": "mutmut.workers.isolation.MutantRunner.wait_for_result",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_بيندينج_عدد": "mutmut.workers.isolation.MutantRunner.pending_count",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_ستارتوب": "mutmut.workers.isolation.MutantRunner.startup",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_سوبميت": "mutmut.workers.isolation.MutantRunner.submit",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_سيجنال_ورك_كومبليت": "mutmut.workers.isolation.MutantRunner.signal_work_complete",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شغّل_فورسيد_فيل": "mutmut.workers.isolation.MutantRunner.run_forced_fail",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شغّل_كلين_تيستس": "mutmut.workers.isolation.MutantRunner.run_clean_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شوتدون": "mutmut.workers.isolation.MutantRunner.shutdown",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_قائمة_كل_تيستس": "mutmut.workers.isolation.MutantRunner.list_all_tests",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_كوليكت_إحصاءات": "mutmut.workers.isolation.MutantRunner.collect_stats",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_يملك_كاباسيتي": "mutmut.workers.isolation.MutantRunner.has_capacity",
-    "ميوتميوت_وركيرس_يسولاتيون_موتانت_نتيجة": "mutmut.workers.isolation.MutantResult",
     "ميوتميوت_وي_بروس_شغّل_نتيجة_بروسير": "mutmut.ui.browse.run_result_browser",
     "ميوتميوت_وي_تيرمينال_ستاتوس_برينتير": "mutmut.ui.terminal.status_printer",
 }
@@ -288,16 +227,14 @@ MUTMUT_CONSTS = {
     "ميوتميوت_موتاتيون_ملف_موتاتيون_جينيراتيد_ماركير": "mutmut.mutation.file_mutation.GENERATED_MARKER",
     "ميوتميوت_وتيلس_فورمات_وتيلس_CLASS_NAME_سيباراتور": "mutmut.utils.format_utils.CLASS_NAME_SEPARATOR",
     "ميوتميوت_وركيرس_سباون_وركير_وركير_ERROR_EXIT_CODE": "mutmut.workers.spawn_worker.WORKER_ERROR_EXIT_CODE",
-    "ميوتميوت_وركيرس_يسولاتيون_سوسبيسياوس_EXIT_CODE": "mutmut.workers.isolation.SUSPICIOUS_EXIT_CODE",
-    "ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_افتراضي_MAX_ريستارتس": "mutmut.workers.isolation.ForkServerRunner.DEFAULT_MAX_RESTARTS",
 }
 
-IMPORT_MODULES = ['mutmut', 'mutmut.code_coverage', 'mutmut.configuration', 'mutmut.core', 'mutmut.models.results', 'mutmut.mutation.data', 'mutmut.mutation.diff_apply', 'mutmut.mutation.file_mutation', 'mutmut.mutation.mutators', 'mutmut.mutation.pragma_handling', 'mutmut.mutation.trampoline', 'mutmut.mutation.trampoline_templates', 'mutmut.runners.harness', 'mutmut.runners.xdist_worker', 'mutmut.state', 'mutmut.stats', 'mutmut.type_checking', 'mutmut.ui.browse', 'mutmut.ui.terminal', 'mutmut.utils.file_utils', 'mutmut.utils.format_utils', 'mutmut.utils.logging_utils', 'mutmut.utils.safe_setproctitle', 'mutmut.workers.isolation', 'mutmut.workers.spawn_worker', 'mutmut.workers.timeout']
+IMPORT_MODULES = ['mutmut', 'mutmut.code_coverage', 'mutmut.configuration', 'mutmut.core', 'mutmut.models.results', 'mutmut.mutation.data', 'mutmut.mutation.diff_apply', 'mutmut.mutation.file_mutation', 'mutmut.mutation.mutators', 'mutmut.mutation.pragma_handling', 'mutmut.mutation.trampoline', 'mutmut.mutation.trampoline_templates', 'mutmut.runners.harness', 'mutmut.runners.xdist_worker', 'mutmut.state', 'mutmut.stats', 'mutmut.type_checking', 'mutmut.ui.browse', 'mutmut.ui.terminal', 'mutmut.utils.file_utils', 'mutmut.utils.format_utils', 'mutmut.utils.logging_utils', 'mutmut.workers.spawn_worker', 'mutmut.workers.timeout']
 IMPORT_CHECK = r"(?<![\w.])(?:mutmut)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 MUTMUT_HELP = [
-    "# mutmut - اختبار الطفرات",
+    "# mutmut - مكتبة mutmut للغة APL",
 ]
 
 _MUTMUT_TOKEN = re.compile(

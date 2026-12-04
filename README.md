@@ -1,6 +1,6 @@
 # مكتبة mutmut للغة APL
 
-اختبار الطفرات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mutmut`.
+مكتبة mutmut للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mutmut`.
 
 ## التثبيت
 
@@ -24,7 +24,7 @@ pip install mutmut
 
 ## الكلمات اللي بتضيفها
 
-**278 عنصراً عربياً** (الدوال: 258، الثوابت: 20).
+**215 عنصراً عربياً** (الدوال: 197، الثوابت: 18).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -204,16 +204,15 @@ pip install mutmut
 | `ميوتميوت_وتيلس_تسجيل_وتيلس_جلب_سجل_ملف_مسار` | `mutmut.utils.logging_utils.get_log_file_path` | دالة |
 | `ميوتميوت_وتيلس_تسجيل_وتيلس_جلب_لوجير` | `mutmut.utils.logging_utils.get_logger` | دالة |
 | `ميوتميوت_وتيلس_تسجيل_وتيلس_سيتوب_ملف_تسجيل` | `mutmut.utils.logging_utils.setup_file_logging` | دالة |
-| `ميوتميوت_وتيلس_ساف_سيتبروكتيتل_ساف_سيتبروكتيتل` | `mutmut.utils.safe_setproctitle.safe_setproctitle` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_بارس_موتانت_مفتاح` | `mutmut.utils.format_utils.parse_mutant_key` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_جلب_موتانت_اسم` | `mutmut.utils.format_utils.get_mutant_name` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_جلب_مودول_فروم_مفتاح` | `mutmut.utils.format_utils.get_module_from_key` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_ستريب_بريفيكس` | `mutmut.utils.format_utils.strip_prefix` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_ماك_موتانت_مفتاح` | `mutmut.utils.format_utils.make_mutant_key` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_مانجليد_اسم_فروم_موتانت_اسم` | `mutmut.utils.format_utils.mangled_name_from_mutant_name` | دالة |
+| `ميوتميوت_وتيلس_فورمات_وتيلس_هل_موتاتيد_ميثود_اسم` | `mutmut.utils.format_utils.is_mutated_method_name` | دالة |
+| `ميوتميوت_وتيلس_فورمات_وتيلس_هل_موتموت_جينيراتيد_اسم` | `mutmut.utils.format_utils.is_mutmut_generated_name` | دالة |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_وريج_فونكتيون_اند_كلاس_ناميس_فروم_مفتاح` | `mutmut.utils.format_utils.orig_function_and_class_names_from_key` | دالة |
-| `ميوتميوت_وتيلس_فورمات_وتيلس_يس_موتاتيد_ميثود_اسم` | `mutmut.utils.format_utils.is_mutated_method_name` | دالة |
-| `ميوتميوت_وتيلس_فورمات_وتيلس_يس_موتموت_جينيراتيد_اسم` | `mutmut.utils.format_utils.is_mutmut_generated_name` | دالة |
 | `ميوتميوت_وتيلس_ملف_وتيلس_انسخ_السو_انسخ_فيليس` | `mutmut.utils.file_utils.copy_also_copy_files` | دالة |
 | `ميوتميوت_وتيلس_ملف_وتيلس_انسخ_سرك_دير` | `mutmut.utils.file_utils.copy_src_dir` | دالة |
 | `ميوتميوت_وتيلس_ملف_وتيلس_تشانج_كود` | `mutmut.utils.file_utils.change_cwd` | دالة |
@@ -224,66 +223,6 @@ pip install mutmut
 | `ميوتميوت_وتيلس_ملف_وتيلس_والك_موتاتابل_فيليس` | `mutmut.utils.file_utils.walk_mutatable_files` | دالة |
 | `ميوتميوت_وركيرس_سباون_وركير_مين` | `mutmut.workers.spawn_worker.main` | دالة |
 | `ميوتميوت_وركيرس_مهلة_ريجيستير_مهلة` | `mutmut.workers.timeout.register_timeout` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_جلب_موتانت_رونير` | `mutmut.workers.isolation.get_mutant_runner` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_رونينج_وركير` | `mutmut.workers.isolation.RunningWorker` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_ريكف_ميساج` | `mutmut.workers.isolation.recv_message` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير` | `mutmut.workers.isolation.SpawnRunner` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_إيقاف_كل_وركيرس` | `mutmut.workers.isolation.SpawnRunner.stop_all_workers` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_انتظار_فور_نتيجة` | `mutmut.workers.isolation.SpawnRunner.wait_for_result` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_بيندينج_عدد` | `mutmut.workers.isolation.SpawnRunner.pending_count` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_ستارتوب` | `mutmut.workers.isolation.SpawnRunner.startup` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_سوبميت` | `mutmut.workers.isolation.SpawnRunner.submit` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_سيجنال_ورك_كومبليت` | `mutmut.workers.isolation.SpawnRunner.signal_work_complete` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شغّل_فورسيد_فيل` | `mutmut.workers.isolation.SpawnRunner.run_forced_fail` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شغّل_كلين_تيستس` | `mutmut.workers.isolation.SpawnRunner.run_clean_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_شوتدون` | `mutmut.workers.isolation.SpawnRunner.shutdown` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_قائمة_كل_تيستس` | `mutmut.workers.isolation.SpawnRunner.list_all_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_كوليكت_إحصاءات` | `mutmut.workers.isolation.SpawnRunner.collect_stats` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سباون_رونير_يملك_كاباسيتي` | `mutmut.workers.isolation.SpawnRunner.has_capacity` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_سيند_ميساج` | `mutmut.workers.isolation.send_message` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_شغّل_ين_فورك` | `mutmut.workers.isolation.run_in_fork` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_شغّل_ين_فورك_ويث_نتيجة` | `mutmut.workers.isolation.run_in_fork_with_result` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير` | `mutmut.workers.isolation.ForkRunner` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_إيقاف_كل_وركيرس` | `mutmut.workers.isolation.ForkRunner.stop_all_workers` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_انتظار_فور_نتيجة` | `mutmut.workers.isolation.ForkRunner.wait_for_result` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_بيندينج_عدد` | `mutmut.workers.isolation.ForkRunner.pending_count` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_ستارتوب` | `mutmut.workers.isolation.ForkRunner.startup` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_سوبميت` | `mutmut.workers.isolation.ForkRunner.submit` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_سيجنال_ورك_كومبليت` | `mutmut.workers.isolation.ForkRunner.signal_work_complete` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شغّل_فورسيد_فيل` | `mutmut.workers.isolation.ForkRunner.run_forced_fail` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شغّل_كلين_تيستس` | `mutmut.workers.isolation.ForkRunner.run_clean_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_شوتدون` | `mutmut.workers.isolation.ForkRunner.shutdown` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_قائمة_كل_تيستس` | `mutmut.workers.isolation.ForkRunner.list_all_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_كوليكت_إحصاءات` | `mutmut.workers.isolation.ForkRunner.collect_stats` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_رونير_يملك_كاباسيتي` | `mutmut.workers.isolation.ForkRunner.has_capacity` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير` | `mutmut.workers.isolation.ForkServerRunner` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_إيقاف_كل_وركيرس` | `mutmut.workers.isolation.ForkServerRunner.stop_all_workers` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_انتظار_فور_نتيجة` | `mutmut.workers.isolation.ForkServerRunner.wait_for_result` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_بيندينج_عدد` | `mutmut.workers.isolation.ForkServerRunner.pending_count` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_ستارتوب` | `mutmut.workers.isolation.ForkServerRunner.startup` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_سوبميت` | `mutmut.workers.isolation.ForkServerRunner.submit` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_سيجنال_ورك_كومبليت` | `mutmut.workers.isolation.ForkServerRunner.signal_work_complete` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شغّل_فورسيد_فيل` | `mutmut.workers.isolation.ForkServerRunner.run_forced_fail` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شغّل_كلين_تيستس` | `mutmut.workers.isolation.ForkServerRunner.run_clean_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_شوتدون` | `mutmut.workers.isolation.ForkServerRunner.shutdown` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_قائمة_كل_تيستس` | `mutmut.workers.isolation.ForkServerRunner.list_all_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_كوليكت_إحصاءات` | `mutmut.workers.isolation.ForkServerRunner.collect_stats` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_يملك_كاباسيتي` | `mutmut.workers.isolation.ForkServerRunner.has_capacity` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_كراش_خطأ` | `mutmut.workers.isolation.ForkServerCrashError` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير` | `mutmut.workers.isolation.MutantRunner` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_إيقاف_كل_وركيرس` | `mutmut.workers.isolation.MutantRunner.stop_all_workers` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_انتظار_فور_نتيجة` | `mutmut.workers.isolation.MutantRunner.wait_for_result` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_بيندينج_عدد` | `mutmut.workers.isolation.MutantRunner.pending_count` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_ستارتوب` | `mutmut.workers.isolation.MutantRunner.startup` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_سوبميت` | `mutmut.workers.isolation.MutantRunner.submit` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_سيجنال_ورك_كومبليت` | `mutmut.workers.isolation.MutantRunner.signal_work_complete` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شغّل_فورسيد_فيل` | `mutmut.workers.isolation.MutantRunner.run_forced_fail` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شغّل_كلين_تيستس` | `mutmut.workers.isolation.MutantRunner.run_clean_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_شوتدون` | `mutmut.workers.isolation.MutantRunner.shutdown` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_قائمة_كل_تيستس` | `mutmut.workers.isolation.MutantRunner.list_all_tests` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_كوليكت_إحصاءات` | `mutmut.workers.isolation.MutantRunner.collect_stats` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_رونير_يملك_كاباسيتي` | `mutmut.workers.isolation.MutantRunner.has_capacity` | دالة |
-| `ميوتميوت_وركيرس_يسولاتيون_موتانت_نتيجة` | `mutmut.workers.isolation.MutantResult` | دالة |
 | `ميوتميوت_وي_بروس_شغّل_نتيجة_بروسير` | `mutmut.ui.browse.run_result_browser` | دالة |
 | `ميوتميوت_وي_تيرمينال_ستاتوس_برينتير` | `mutmut.ui.terminal.status_printer` | دالة |
 | `ميوتميوت_إحصاءات_سوسبيسياوس_EXIT_CODE` | `mutmut.stats.SUSPICIOUS_EXIT_CODE` | ثابت |
@@ -304,5 +243,3 @@ pip install mutmut
 | `ميوتميوت_موتاتيون_ملف_موتاتيون_جينيراتيد_ماركير` | `mutmut.mutation.file_mutation.GENERATED_MARKER` | ثابت |
 | `ميوتميوت_وتيلس_فورمات_وتيلس_CLASS_NAME_سيباراتور` | `mutmut.utils.format_utils.CLASS_NAME_SEPARATOR` | ثابت |
 | `ميوتميوت_وركيرس_سباون_وركير_وركير_ERROR_EXIT_CODE` | `mutmut.workers.spawn_worker.WORKER_ERROR_EXIT_CODE` | ثابت |
-| `ميوتميوت_وركيرس_يسولاتيون_سوسبيسياوس_EXIT_CODE` | `mutmut.workers.isolation.SUSPICIOUS_EXIT_CODE` | ثابت |
-| `ميوتميوت_وركيرس_يسولاتيون_فورك_سيرفير_رونير_افتراضي_MAX_ريستارتس` | `mutmut.workers.isolation.ForkServerRunner.DEFAULT_MAX_RESTARTS` | ثابت |

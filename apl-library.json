@@ -1,6 +1,6 @@
 {
   "name": "mutmut",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة mutmut للغة APL",
   "description": "اختبار الطفرات. كلمات عربية للغة APL تلف حزمة mutmut.",
   "entry": "mutmut_funcs.py",
