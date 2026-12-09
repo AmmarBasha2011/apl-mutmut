@@ -1,18 +1,19 @@
 {
-  "name": "mutmut",
-  "version": "1.1.0",
-  "title": "مكتبة mutmut للغة APL",
-  "description": "اختبار الطفرات. كلمات عربية للغة APL تلف حزمة mutmut.",
-  "entry": "mutmut_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mutmut"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mutmut"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mutmut"
+ "name": "mutmut",
+ "version": "1.1.0",
+ "title": "مكتبة mutmut للغة APL",
+ "description": "اختبار الطفرات. كلمات عربية للغة APL تلف حزمة mutmut.",
+ "entry": "mutmut_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mutmut"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mutmut"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mutmut",
+ "package": "mutmut"
 }
